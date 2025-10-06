@@ -1,0 +1,49 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+   .container{
+    margin: auto;
+    padding: 30px;
+    width: fit-content;
+    background-color: #eee;
+    border-radius: 8px;
+   } 
+    .tag-container {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .tag {
+      background-color: #eee;
+      padding: 5px 10px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+    }
+    .tag button {
+      margin-left: 8px;
+      background: none;
+      border: none;
+      color: red;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+    input[type="text"], input[type="number"], select {
+      padding: 8px;
+      width: 250px;
+    }
+    button {
+      margin-left: 10px;
+      padding: 6px 10px;
+      color: #eee;
+      background-color: rgb(20, 191, 238);
+      border: none;
+      border-radius: 4px;
+    }
